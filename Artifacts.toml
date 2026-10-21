@@ -6,7 +6,7 @@ os = "macos"
 
     [[MLIR.download]]
     sha256 = "f90c712b63fd48971f75f6f2c1ec06c3225728d6258016144f958de7e46614a1"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-apple-darwin-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-apple-darwin-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -17,7 +17,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "1e1ca1f3f82d20c20b2b6741c600ebf68cf2e9ec44f2955974120bc1f3e92ff0"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -28,7 +28,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "057f2da5745f98256fcc146d7692e3a8de2f1d88d37dc1ab791840a5242140f1"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 git-tree-sha1 = "1d2947f07b5b2b38fb832e0eea9096eae293cd53"
@@ -37,7 +37,7 @@ os = "freebsd"
 
     [[MLIR.download]]
     sha256 = "ac629388a1e00b03e36b22284ce41cc8f72c3516747b889150b68cc418e64e6f"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -49,7 +49,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "49d481e4d57eacee4531f15f28c7031dc5df7f2c638cb56435026b1aa8d181ce"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -61,7 +61,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "52683ea73a93686d91a42c1bfc1bdfb073dd4a0215b04e6ae7d740e33d7581b6"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -73,7 +73,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "85961bf1329c57897d7157a4dfc6246faa2a32fe9c9173ba34320dcd22bd19c0"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -85,7 +85,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "0fd414c13d23eb8fad1e1df4951dc7564848fa7cd09f8d895c510b6dabb853a4"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -96,7 +96,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "b5995a5c21d8292b68e1fc7feb6bcccbadb41230720ec5120e38989dd086178d"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -106,7 +106,7 @@ os = "windows"
 
     [[MLIR.download]]
     sha256 = "f64c7a52f5819f74203a0c692626637759b222eee9feb899102c1f0ec1537da6"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -117,7 +117,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "cc89a2411b766df2003e503d53ef3fbdc17cf83f11f2890aefdab4c1c9900e8b"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -128,7 +128,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "e030f877f43043fcd395dc2de323a392d56684318a3dcecd3f2fb3ecc4e665ae"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 git-tree-sha1 = "d70e6dbba13de87cac113957ebf7c7c0cb0d54ae"
@@ -137,7 +137,7 @@ os = "macos"
 
     [[MLIR.download]]
     sha256 = "db6ed648dba4bfe1479e51d1b21052f269bb38c426010734d45300d0695cfcc3"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-apple-darwin-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-apple-darwin-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -148,7 +148,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "20fc03047441f5d97d2166d6a3713cca0045f7dcac916b7629ef7f7c2b785aba"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -160,7 +160,7 @@ sanitize = "memory"
 
     [[MLIR.download]]
     sha256 = "20fc03047441f5d97d2166d6a3713cca0045f7dcac916b7629ef7f7c2b785aba"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -171,7 +171,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "b8fa0b960b6620a56e4329fa7ca4bd28352e78a973a4e0d09a0bcd64efd42679"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 git-tree-sha1 = "fa07337bec651a698522821e5e61f19fa36996b1"
@@ -180,7 +180,7 @@ os = "freebsd"
 
     [[MLIR.download]]
     sha256 = "73aaf1bd183403294d7513dd202752dfec0509cc0a7d9880e7c7c3573cf08adb"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -190,7 +190,7 @@ os = "windows"
 
     [[MLIR.download]]
     sha256 = "9741fd9a4b01a79a7a070fad1e62567218056e2531ccdd24285f00887355f873"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 git-tree-sha1 = "0c64d4f92c4b2e2658dcad4fd419fa7545d7b132"
@@ -199,7 +199,7 @@ os = "macos"
 
     [[MLIR.download]]
     sha256 = "5c10da1ed5db4f03f483d38469825ed34934e66d217f12f748fd18cf43834e3f"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -210,7 +210,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "323a211c70e7c9f961e19ac292dd4a42f8c97fc187d42f4f8be89c07bc66d5c9"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -221,7 +221,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "ecd5783a5c025d4433bdca6e35fbc4fb716f3433ff213f97d3fdaf4335cc759c"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 git-tree-sha1 = "59a64753862d3e764ca7ca5bcd94752008876a05"
@@ -230,7 +230,7 @@ os = "freebsd"
 
     [[MLIR.download]]
     sha256 = "9bd010dce1537870bb90ae4e0ad578411a77c4043658d5b851e3730088e0b815"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -242,7 +242,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "eeb7b1037a9ae62370c389fe48b181d8f12af64c28b49ba126fd2233051e11b7"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -254,7 +254,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "a61078934e5459dbcb7e372bf540b1a8619c164b16d3aa28126a60c5d7a095e0"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -266,7 +266,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "4d225e9cd977dbe5fd97214169a96179692fd5650a69ef91b04be458670543dc"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -278,7 +278,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "b11e1a255e2bd4d9586e9d039e37269de560f94fa42939d5bbb72c991efa5427"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -289,7 +289,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "79e452476988b8388a7c7a0b481f751f236803f4b7575914af49e9d730cda5e5"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -299,7 +299,7 @@ os = "windows"
 
     [[MLIR.download]]
     sha256 = "c8ce6fad53270688439feeebf43bb29a3dae19203f8b726eac54c8bb1e3456fe"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -310,7 +310,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "93b5653abb1ba7a1c7ccff27b156946279f633616609642a440ab95377a6390e"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -321,7 +321,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "0ccd29f67c900c1e6734dd1b1f0bc8b0e7f45e340a69782d310a89dc6f747ea3"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 git-tree-sha1 = "12b683c78fc9ac0e272716a79df124857730168b"
@@ -330,7 +330,7 @@ os = "macos"
 
     [[MLIR.download]]
     sha256 = "fb150875ace0ddc1da1a0aa0db7cd42bd431122aff21e7ccaefdf20abaed30e9"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -341,7 +341,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "1a5e1de024d5d82965ec3ac5737bd42353d341b670db16e69cb79d8661c0a5b2"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -353,7 +353,7 @@ sanitize = "memory"
 
     [[MLIR.download]]
     sha256 = "1a5e1de024d5d82965ec3ac5737bd42353d341b670db16e69cb79d8661c0a5b2"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -364,7 +364,7 @@ os = "linux"
 
     [[MLIR.download]]
     sha256 = "9841dfa38d1d8610705861b67fee64a0fd7f41b79ae869b14624fe1a3afda66f"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 git-tree-sha1 = "339b18375cd3bb7a1bbbd3ac360e19233d635412"
@@ -373,7 +373,7 @@ os = "freebsd"
 
     [[MLIR.download]]
     sha256 = "1ddfbef34254194775ee21d666d0b5f7701ba9180252b1dd874f05aa2d2cc138"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -383,4 +383,4 @@ os = "windows"
 
     [[MLIR.download]]
     sha256 = "c6a6f9609c7c09f5d9f32e2eaf021ff4d9fb6e584d5d3b751c4320cf08c3e098"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+0/MLIR.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v23.1.4+1/MLIR.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
