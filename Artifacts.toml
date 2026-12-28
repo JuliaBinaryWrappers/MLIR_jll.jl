@@ -1,346 +1,364 @@
 [[MLIR]]
 arch = "aarch64"
-git-tree-sha1 = "eb481f7c413ba768da963f314c598e8174900d0e"
-llvm_version = "16"
+git-tree-sha1 = "db054c5aff68e3d305e7e0ff0ac94581c85c8fe9"
+llvm_version = "18"
 os = "macos"
 
     [[MLIR.download]]
-    sha256 = "b1e2f2d30cb0cde52232591b094d5dd2d12ad3d2089e3a4202a4ab4755054ad0"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.aarch64-apple-darwin-llvm_version+16.tar.gz"
+    sha256 = "58a8955d347640c14b86b6b7d70a0930b27588f5768ab0024cb8cea2f517790b"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-apple-darwin-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fa1af26104f32d6d83ef2426dc42c37eb36eebb1"
+git-tree-sha1 = "fd123aedeefb1825fd47bcd3b1874d7078c410e7"
 libc = "glibc"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "ce2819587c54d7c19b0e678e531fa55defbe12a731e21e3dbe77ebc8405e7ede"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.aarch64-linux-gnu-cxx11-llvm_version+16.tar.gz"
+    sha256 = "f2581d8365b61153e1bbaec3e44f1bd756e12c25bccc5389fcbf8e9df8d6ac6f"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-linux-gnu-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a6250af49166fcfc1d8e62b1bb2b6a08b173d1d9"
+git-tree-sha1 = "f1368f15b1d5f39d8f7e5d7525111f6a811e19a5"
 libc = "musl"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "466445a6a543fd282c9168d3d4034cd72bf0c30bc4b3d2e8c7b7bc5a3a05530d"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.aarch64-linux-musl-cxx11-llvm_version+16.tar.gz"
+    sha256 = "bcc8fc30ca0dd7611a34fe92b78f38023026ca5fd95c4aa7becb85503294a02c"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-linux-musl-cxx11-llvm_version+18.tar.gz"
+[[MLIR]]
+arch = "aarch64"
+git-tree-sha1 = "f66ed0879c5697b7ce3145d4e5cac684ff36b367"
+llvm_version = "18"
+os = "freebsd"
+
+    [[MLIR.download]]
+    sha256 = "a84efa093741f75c7f2719f9877308062fed24116a3e9e380cc27b58a891c3e6"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-unknown-freebsd-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6821ee66cb6afe8bf7969a2a801d022bb0bbb4fd"
+git-tree-sha1 = "04b0fb8217689873ac45961c6445ce3d7fe945bd"
 libc = "glibc"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "36db23e8e5ebce036250b1a1fb6577d0b4624021ec4bceb23dcbb973fa60f402"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv6l-linux-gnueabihf-cxx11-llvm_version+16.tar.gz"
+    sha256 = "04675c45826c52b6aaaaa6c87eea038078f2566e8510d27d7e73c998e95ca58e"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv6l-linux-gnueabihf-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e8709b136839f51cbbf8846f10b20d8ef86ea732"
+git-tree-sha1 = "f4e570a30244fd603826588ab69917687046e277"
 libc = "musl"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "61fc34a37eb28208e5c128628387fee0c410e83d5a8f79770f1b63955b9cffa4"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv6l-linux-musleabihf-cxx11-llvm_version+16.tar.gz"
+    sha256 = "9e22e8cee04a023f3abcdf8c3c32a1275ebfd6c0c7ba27bb08654f85843b5bb7"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv6l-linux-musleabihf-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c3da2dbf75c4ca26535c789ae7772e52f3c927ed"
+git-tree-sha1 = "68042fbcbb539a7d1625f5c1e1a2d0cf160d00a7"
 libc = "glibc"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "d83c7e73390eda5c057980a377478cf9e092fa524e3c014328b83e9d708f53cb"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv7l-linux-gnueabihf-cxx11-llvm_version+16.tar.gz"
+    sha256 = "45d9f72faf9b78cb3588b05ae693c40fbccc4d27718e352160f0f144c0204cc4"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv7l-linux-gnueabihf-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "11496e98564a5aa9e76496a0c6b361db49cd3f55"
+git-tree-sha1 = "31ce595012606e907ad7dbbcf7e4102525e51534"
 libc = "musl"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "1c5fd9d9907eaa559971daddef605b3646dab82968fee6e66dc48ec22fb4a89c"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv7l-linux-musleabihf-cxx11-llvm_version+16.tar.gz"
+    sha256 = "c436ce1a59bc97c76888b2a4ee4073b34f72cb05d8c910dbf6c85eca51141d00"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv7l-linux-musleabihf-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2563c473e853de65c3ca0574ee2dd5adf458e1f3"
+git-tree-sha1 = "810da15568bb464f2cd7dd51c18d07b8efe2ac69"
 libc = "glibc"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "579f00cd395715891d78175a0826db3ff614bead1a126628e30734a3730a1ad0"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.i686-linux-gnu-cxx11-llvm_version+16.tar.gz"
+    sha256 = "fa94f6c3d775639eab1f04da23e62e7d9a386e296219216e28c3ed9893b464a3"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.i686-linux-gnu-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8b1d0471379bd9d1aac7385025783c8bc3ea1660"
-llvm_version = "16"
+git-tree-sha1 = "7158903bf84260bba93df66afefb6a4cde2db35a"
+llvm_version = "18"
 os = "windows"
 
     [[MLIR.download]]
-    sha256 = "5a42b060f4e5c7201375945c021dc7b818b1b9d5987b25926851625892ccd86b"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.i686-w64-mingw32-cxx11-llvm_version+16.tar.gz"
+    sha256 = "2fab12ec794014ff3a450e61f8851cb67fdabcd978182ccf9596b0daaa8ba673"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.i686-w64-mingw32-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ddab93c2c8654f688c6ccf08ead44e47a6699e2e"
+git-tree-sha1 = "453b0f82c7aa727782f376a1f4c16ee37fc655b3"
 libc = "glibc"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "1654d221559d445aae6d5128e2035ab7b96cda45754e38b85a012ae987654a30"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.powerpc64le-linux-gnu-cxx11-llvm_version+16.tar.gz"
+    sha256 = "bcad3c7f576380aac33c53b957e980c31e8c7e2355c0fb624b0b4ac2244cab44"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.powerpc64le-linux-gnu-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "x86_64"
-git-tree-sha1 = "bf01af20d5b4cc282572e6ac90ac0b98acc1ceb2"
-llvm_version = "16"
+git-tree-sha1 = "ea0dc253f0b699d57534004d37ce16da57268b35"
+llvm_version = "18"
 os = "macos"
 
     [[MLIR.download]]
-    sha256 = "f0d564687aafefaba95e49f5b999e059b1e164d9728fe6831f80642258dae38f"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-apple-darwin-llvm_version+16.tar.gz"
+    sha256 = "e192ce2f52e7566a18b08e332847e19fc62514260ad83eaaedbd207d6576dd87"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-apple-darwin-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "efe59bd976d9c7e0a0b62bb26e25bb3f1956567b"
+git-tree-sha1 = "44f30ae6bb6ceb8e6cedc885af5ed290e112347c"
 libc = "glibc"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "ea5030bed1f0b95d4057bf5bbae2a89da7bbc00572e0ea09409cbf8a33cb9cd5"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-linux-gnu-cxx11-llvm_version+16.tar.gz"
+    sha256 = "a9c42b7a9bec44cc48677c1e14aa5edda88602535642a302970d63ecc7dfef5b"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-linux-gnu-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "efe59bd976d9c7e0a0b62bb26e25bb3f1956567b"
+git-tree-sha1 = "44f30ae6bb6ceb8e6cedc885af5ed290e112347c"
 libc = "glibc"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 sanitize = "memory"
 
     [[MLIR.download]]
-    sha256 = "ea5030bed1f0b95d4057bf5bbae2a89da7bbc00572e0ea09409cbf8a33cb9cd5"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+16.tar.gz"
+    sha256 = "a9c42b7a9bec44cc48677c1e14aa5edda88602535642a302970d63ecc7dfef5b"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ee60e58eb3fed3640bdee75fd86be44d618572e0"
+git-tree-sha1 = "ae030ce4cf1ff914cc5f0972526d7bccbbbb3197"
 libc = "musl"
-llvm_version = "16"
+llvm_version = "18"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "af3088d7adbdf21083641a584f969bb06fa286d4ec597b0897ab5eb56d36eaff"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-linux-musl-cxx11-llvm_version+16.tar.gz"
+    sha256 = "f920ecddf09a83e30efd68b4f77930bec6a5752905d1435d0374f1a2804a7535"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-linux-musl-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "x86_64"
-git-tree-sha1 = "7846abc02c1757e4572de4c8077f40c763de44a4"
-llvm_version = "16"
+git-tree-sha1 = "433348140c7537d59dde028533c3f2c29c5f3f77"
+llvm_version = "18"
 os = "freebsd"
 
     [[MLIR.download]]
-    sha256 = "1b7f9a7031d74a7b674660aab121f61bac55dcfa928a7b1c9ac1eafa78a6bf19"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-unknown-freebsd-llvm_version+16.tar.gz"
+    sha256 = "fa508e4d521d6261ce5591dcc0001eba5256ff1ecf123672a9cdf014dc560e2d"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-unknown-freebsd-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e61ee6937f85fb4f4d99b2381d6362f5b6a61aee"
-llvm_version = "16"
+git-tree-sha1 = "307015d874c8f422a47381bb80576527c2482709"
+llvm_version = "18"
 os = "windows"
 
     [[MLIR.download]]
-    sha256 = "6d262f5f152f4f31f70e65aac12d4cc80ca71cd0652debf211b8a3fc07d6efa9"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-w64-mingw32-cxx11-llvm_version+16.tar.gz"
+    sha256 = "9b13bbe52f66ce49ab1265597f0366c7c442167be5f55ca2ebdb420d54fe4284"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-w64-mingw32-cxx11-llvm_version+18.tar.gz"
 [[MLIR]]
 arch = "aarch64"
-git-tree-sha1 = "94f82895b569672d4d02d2778b37f80114a76f39"
-llvm_version = "16.asserts"
+git-tree-sha1 = "73d09d7ddf20f41cc3c7e628961a5d146d787bd8"
+llvm_version = "18.asserts"
 os = "macos"
 
     [[MLIR.download]]
-    sha256 = "197c36688b89bc28047ee909f24a317dceebb066599dd14486f95d675e58545c"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.aarch64-apple-darwin-llvm_version+16.asserts.tar.gz"
+    sha256 = "f9723f6e6b97d8b89ecfbbb2101e1a8870d6eb80b42d39be1de4370a0371c7dd"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-apple-darwin-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1f00af5adb9ceda0073690d1824ed67d7a451f85"
+git-tree-sha1 = "ee5cd8eda47cb4c2efef37d6a4e76dd70ed8feea"
 libc = "glibc"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "f84778f9aa4bcf4168e5f101203db8083ad3f37ab050aa515c056b527f0abbd0"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.aarch64-linux-gnu-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "fd5c1be3e5406af346a1d0d9371e85ce83a985acc0fa30b72fbd35408e557066"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-linux-gnu-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9e82890da6f425fcbe656a2d4d2d828018ae15f8"
+git-tree-sha1 = "5569c50e1f381d58faf859f11d9a680f29ca3a6a"
 libc = "musl"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "b634f78a3209e4c72981aed836fd05b8f02bfdf00eead6c6f49ea4d7edb8056c"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.aarch64-linux-musl-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "1ae9ba1fbc32a418999c5743cfcdcd097d097879ebce7b1bcd64efbae16ebbf7"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-linux-musl-cxx11-llvm_version+18.asserts.tar.gz"
+[[MLIR]]
+arch = "aarch64"
+git-tree-sha1 = "6e694f4dd741444534ec88a80246b41527877cd7"
+llvm_version = "18.asserts"
+os = "freebsd"
+
+    [[MLIR.download]]
+    sha256 = "6dd134f30c63f27ac4282e8272babbb7f681a14fb5b9d72d08a38f33afdace05"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.aarch64-unknown-freebsd-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "661707077d280a5d8412672f3a41ed7d1ac3c810"
+git-tree-sha1 = "1271d1f079667809a2e488b9d08581a3f521cdbe"
 libc = "glibc"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "847bb9a02ba57b0c03567ef7104a62f4b5fc564a6e2d1c283fab773de9fcad74"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv6l-linux-gnueabihf-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "c64093cca9efecf44475b050a3a0e07abce734afcaaff1dc033d725752490ced"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv6l-linux-gnueabihf-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7f820f35b252a342bbcb29c47a182292c5f2dfad"
+git-tree-sha1 = "7e1ef8f0a1d04bccf3073f781812435921112ebe"
 libc = "musl"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "886bc33f5435e9caabac0c6c2fba1f0b9657e4875c36703f0c5e3083983df679"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv6l-linux-musleabihf-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "a7af22fcd8a92baeab11b7a8c74c31c80d3e5b71ae62bbb8cee457a70083d08a"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv6l-linux-musleabihf-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7f924f6de905d1e0ad58bff32e8e7c11ec37e8c5"
+git-tree-sha1 = "6b28e894e02174a188c1cfbbb9fccfea83ad5518"
 libc = "glibc"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "577406e416b8d0403d2da49ad74a36a282ec10d40d9e619d6cc144e830dc911d"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv7l-linux-gnueabihf-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "20d4c5ca6ca02d39bc7442b0a1ac05c0be3d57dce4ef3e581b68d9850c2093e2"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv7l-linux-gnueabihf-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0b3364570d6d6bbb64c1abd9a27a07a03a009b09"
+git-tree-sha1 = "b35187c6b5661085124869ec57ed952d88928592"
 libc = "musl"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "17ff17b096b1143bd8e68f53ea60f9ce666835832545a49bae47f2c29fcbb042"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.armv7l-linux-musleabihf-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "4e04995896018225890005d1ac61b6a60ba8188e9a5a00109b966764f252b6b2"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.armv7l-linux-musleabihf-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3c64666cad4dcc1b13083951644e66089366f744"
+git-tree-sha1 = "e485995a56b0b20aa18ef3eb695c45d012d820c1"
 libc = "glibc"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "111f7b463a520086b3ce835f4a45e9dbcad3b8c5b84ad9444d41ce6cb932370f"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.i686-linux-gnu-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "7b57a83f49a1ed88133343767776a5e5d5651c156b85ad69afc682d285fb6e13"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.i686-linux-gnu-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8b7dfa32b09151e84ee4ce2d4fe33bbafd909935"
-llvm_version = "16.asserts"
+git-tree-sha1 = "37242984279495b9a9d1a39157eabbae401ec588"
+llvm_version = "18.asserts"
 os = "windows"
 
     [[MLIR.download]]
-    sha256 = "d9c6bdec30235c44b143363794256e5fa49b98f6a6c04ce1bb45a9b50dc3a588"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.i686-w64-mingw32-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "aa5df196d8371eb6e5e6bb1e077744c1b4fc2d4a8384e902c664804bb8ee6284"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.i686-w64-mingw32-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "09a64a6bb3db56ae0e201af9afde9236950c751b"
+git-tree-sha1 = "98f89ca3d24b8debbb65f106b7776a3d36fa38ff"
 libc = "glibc"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "92813c144c2016fe7183ff7468e309acaccaeb7ef091a9b5fca8ed70ae349b76"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.powerpc64le-linux-gnu-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "e92bc18c81a56f2bbbb0246fb01072c9af640f14d61c88a84aff418c1bc30c44"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.powerpc64le-linux-gnu-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
-git-tree-sha1 = "65a4afa0a0ca08a701472b8213f0b089383648f3"
-llvm_version = "16.asserts"
+git-tree-sha1 = "21c152c8e89032a69ebe372e470667773234b65d"
+llvm_version = "18.asserts"
 os = "macos"
 
     [[MLIR.download]]
-    sha256 = "4800dd1474f26c0add9eb621608ad2108503790f6fef1fe833198925007eb132"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-apple-darwin-llvm_version+16.asserts.tar.gz"
+    sha256 = "70f21f881c8b4e190476ac6469f221b940cec8044dd61cee7065c94286fbba5c"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-apple-darwin-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "46af24bb38bb3344118075fbddf156cc85ea8cc0"
+git-tree-sha1 = "4212b8dc49d8dfeb226eb737fabe79c576c622d7"
 libc = "glibc"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "295bf0e8b223c72d1145fd7da1b709a2aba0d11feeb3b4697f68ea1b50e8ffd7"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-linux-gnu-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "bce3d702725b9bbd9772e9c6c075e1835ce11b6ed2b7d620302d7c2812fb25ba"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-linux-gnu-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "46af24bb38bb3344118075fbddf156cc85ea8cc0"
+git-tree-sha1 = "4212b8dc49d8dfeb226eb737fabe79c576c622d7"
 libc = "glibc"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 sanitize = "memory"
 
     [[MLIR.download]]
-    sha256 = "295bf0e8b223c72d1145fd7da1b709a2aba0d11feeb3b4697f68ea1b50e8ffd7"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+16.asserts.tar.gz"
+    sha256 = "bce3d702725b9bbd9772e9c6c075e1835ce11b6ed2b7d620302d7c2812fb25ba"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "68d75d32ec6813d795f15369d18fd141a0d79180"
+git-tree-sha1 = "2ffcfd4a293b78647ce3df52a935bf9a0bb9e9f8"
 libc = "musl"
-llvm_version = "16.asserts"
+llvm_version = "18.asserts"
 os = "linux"
 
     [[MLIR.download]]
-    sha256 = "09429e2766aa2c0b336d8e9554980f3f973f0b7513ea7e8fb0ca7c86df2ba0fd"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-linux-musl-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "82a83c20442a865282e5d098defb015ac4d941575ff1b8dfd7c1bcb946d3ee57"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-linux-musl-cxx11-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
-git-tree-sha1 = "59a8fd5f1e5e45fae0e824fefc595f66c269a3a5"
-llvm_version = "16.asserts"
+git-tree-sha1 = "0a4b1c7de6663443368a3f4cd83c71680808b02f"
+llvm_version = "18.asserts"
 os = "freebsd"
 
     [[MLIR.download]]
-    sha256 = "f0a0d5c848c190cc6fd3002ff7700781e82bc8f4a956472a302b0b362315588d"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-unknown-freebsd-llvm_version+16.asserts.tar.gz"
+    sha256 = "4b1c86d70474ad689929c03e5408460efb2f94a93aa870aac7c2894f7820fc9a"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-unknown-freebsd-llvm_version+18.asserts.tar.gz"
 [[MLIR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "53d9f78c718096c3b1186667851d76fd12fa53f4"
-llvm_version = "16.asserts"
+git-tree-sha1 = "e8b8f059a71d61f57595078739cef3d634003624"
+llvm_version = "18.asserts"
 os = "windows"
 
     [[MLIR.download]]
-    sha256 = "2811554ee021fafbeb261112f5180891356d33c57724b2e9b0dfd9207625a84f"
-    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v16.0.6+6/MLIR.v16.0.6.x86_64-w64-mingw32-cxx11-llvm_version+16.asserts.tar.gz"
+    sha256 = "844368841880f0d1d4b6bde3dc54741e9aeac1369677ca62d4a2890d7e3eb896"
+    url = "https://github.com/JuliaBinaryWrappers/MLIR_jll.jl/releases/download/MLIR-v18.1.7+6/MLIR.v18.1.7.x86_64-w64-mingw32-cxx11-llvm_version+18.asserts.tar.gz"

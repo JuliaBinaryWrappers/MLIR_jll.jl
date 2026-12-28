@@ -1,4 +1,4 @@
-version = "16.0.6+6"
+version = "18.1.7+6"
 name = "MLIR_jll"
 uuid = "a70bccb4-a5c0-5e2e-a329-e731972457e8"
 
@@ -12,8 +12,8 @@ TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
 
 [compat]
 Libdl = "< 0.0.1, 1"
-julia = "1.11 - 1.12"
+julia = "~1.12"
 JLLWrappers = "1.7.0"
-libLLVM_jll = "16.0.6"
+libLLVM_jll = "18.1.7"
 Artifacts = "< 0.0.1, 1"
 TOML = "< 0.0.1, 1"
